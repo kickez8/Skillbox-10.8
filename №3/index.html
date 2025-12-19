@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Сортировка цен</title>
+</head>
+<body>
+
+<h2>Цены</h2>
+
+<!-- Ненумерованный список для отображения цен -->
+<ul id="priceList"></ul>
+
+<!-- Кнопки для сортировки -->
+<button id="sortAsc">Сортировать по возрастанию</button>
+<button id="sortDesc">Сортировать по убыванию</button>
+
+<script>
+  // Исходный массив цен
+  const prices = [100, 500, 250, 750, 300];
+
+  // Функция для отображения цен
+  function displayPrices(pricesArray) {
+    const list = document.getElementById('priceList');
+    list.innerHTML = ''; // Очистить текущий список
+    pricesArray.forEach(price => {
+      const li = document.createElement('li');
+      li.textContent = price;
+      list.appendChild(li);
+    });
+  }
+
+  // Функция для сортировки по возрастанию
+  function sortAscending() {
+    prices.sort((a, b) => a - b);
+    displayPrices(prices);
+  }
+
+  // Функция для сортировки по убыванию
+  function sortDescending() {
+    prices.sort((a, b) => b - a);
+    displayPrices(prices);
+  }
+
+  // Назначение обработчиков событий
+  document.getElementById('sortAsc').addEventListener('click', sortAscending);
+  document.getElementById('sortDesc').addEventListener('click', sortDescending);
+
+  // Первоначально отображаем список
+  displayPrices(prices);
+</script>
+
+</body>
+</html>

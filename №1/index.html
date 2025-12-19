@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-галерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Мини-галерея</h1>
+    
+    <div id="fullSizeContainer">
+        <p id="placeholder">Выберите миниатюру</p>
+        <img id="fullImage" style="display:none;">
+    </div>
+    
+    <div class="thumbnails">
+         <img class="thumbnail" 
+         src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=150&h=100&fit=crop" 
+         data-full="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&fit=crop">
+    
+    <img class="thumbnail" 
+         src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=150&h=100&fit=crop" 
+         data-full="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&fit=crop">
+    
+    <img class="thumbnail" 
+         src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=150&h=100&fit=crop" 
+         data-full="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&fit=crop">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Список</title>
+</head>
+<body>
+    <button onclick="addItem()">Добавить элемент</button>
+    <button onclick="removeItem()">Удалить</button>
+    <ul id="list"></ul>
+    
+    <script>
+        function addItem() {
+            const li = document.createElement('li');
+            li.textContent = 'Новый элемент списка';
+            document.getElementById('list').appendChild(li);
+        }
+        
+        function removeItem() {
+            const list = document.getElementById('list');
+            if (list.lastChild) list.removeChild(list.lastChild);
+        }
+    </script>
+</body>
+</html>
